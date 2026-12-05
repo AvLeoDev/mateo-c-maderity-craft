@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maderity Craft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <!-- Sidebar con lista de elementos -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Elementos (<span id="unlocked-count">4</span>)</h2>
+        <input type="text" id="search-input" placeholder="Buscar elemento..." />
+      </div>
+      <div class="elements-list" id="elements-list">
+        <!-- Se llena dinámicamente con JS -->
+      </div>
+      <div class="sidebar-footer">
+        <button id="clear-btn" class="sketch-btn">Limpiar Mesa</button>
+        <button id="reset-btn" class="sketch-btn danger">Reiniciar</button>
+      </div>
+    </aside>
+
+    <!-- Canvas principal de juego -->
+    <main class="canvas-area" id="canvas-area">
+      <h1 class="game-title">maderity craft</h1>
+      <div class="instructions">
+        💡 Haz clic o arrastra un elemento para ponerlo en la mesa.<br>
+        Arrastra un elemento sobre otro para combinarlos. Doble clic para eliminar.
+      </div>
+      <div id="drop-zone" class="drop-zone"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
